@@ -1,22 +1,40 @@
-referencias-oficiales/
-desktop_prototype/__pycache__/
-desktop_prototype/tests/__pycache__/
-desktop_prototype/build/
-desktop_prototype/dist/
-desktop_prototype/*.spec
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+src-tauri/target/
+src-tauri/gen/
+.env
+.env.*
+!.env.example
 *.exe
 *.crx
 *.zip
-.env
-
-# Local isolated build environments; never commit vendored Python binaries
-.venv*/
-venv/
-__pycache__/
-*.pyc
-
-# Driver signing/release material must remain outside Git
-native/driver/signed-package/
 *.pfx
 *.p12
 *.pvk
+legacy/desktop_prototype/__pycache__/
+legacy/desktop_prototype/tests/__pycache__/
+legacy/desktop_prototype/build/
+legacy/desktop_prototype/dist/
+legacy/native/driver/signed-package/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0d1524" />
+    <meta name="description" content="Reconstrucción Tauri de OneTunnel" />
+    <title>OneTunnel</title>
+    <script type="module" src="/src/main.ts" defer></script>
+  </head>
+
+  <body>
+    <main class="shell">
+      <header class="brand">
+        <span class="brand-mark" aria-hidden="true">O</span>
+        <div>
+          <p class="eyebrow">ONETUNNEL · RECONSTRUCCIÓN</p>
+          <h1>Base de escritorio preparada</h1>
+        </div>
+      </header>
+      <section class="status-card" aria-labelledby="status-title">
+        <span class="status-dot" aria-hidden="true"></span>
+        <div>
+          <h2 id="status-title">Entorno de desarrollo</h2>
+          <p id="app-status" role="status" aria-live="polite">Comprobando backend Rust…</p>
+        </div>
+      </section>
+      <p class="notice">
+        Esta base aún no conecta servidores ni modifica la red. Las funciones se migrarán
+        por etapas y se validarán antes de sustituir el proyecto archivado.
+      </p>
+      <footer>Sin drivers · Sin cambios del sistema · Sin credenciales persistidas</footer>
+    </main>
+  </body>
+</html>
